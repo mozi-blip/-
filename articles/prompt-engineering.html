@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI提示工程：让AI更懂你 - 我的博客</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📝</text></svg>">
+    <link rel="stylesheet" href="../style.css">
+    <style>.article-header{background-color:var(--bg-dark);color:white;padding:6rem 0 3rem;border-bottom:1px solid var(--border-color)}.article-meta{display:flex;gap:2rem;margin-top:1.5rem;opacity:.9;flex-wrap:wrap}.article-meta-item{display:flex;align-items:center;gap:.5rem;color:var(--text-light)}.article-body{max-width:900px;margin:0 auto;padding:4rem 40px}.article-body h2{font-size:2rem;margin-top:3rem;margin-bottom:1rem;color:var(--text-color);border-left:4px solid var(--primary-color);padding-left:1rem}.article-body h3{font-size:1.5rem;margin-top:2rem;margin-bottom:.75rem;color:var(--text-color)}.article-body p{font-size:1.125rem;line-height:1.8;margin-bottom:1.5rem;color:var(--text-light)}.article-body ul,.article-body ol{font-size:1.125rem;line-height:1.8;margin-bottom:1.5rem;padding-left:2rem;color:var(--text-light)}.article-body li{margin-bottom:.5rem}.article-body strong{color:var(--primary-color);font-weight:600}.article-body blockquote{border-left:4px solid var(--primary-color);padding:1.5rem;margin:2rem 0;font-style:italic;color:var(--text-dark);background:var(--bg-card)}.back-link{display:inline-flex;align-items:center;gap:.5rem;color:var(--primary-color);text-decoration:none;margin-bottom:2rem;transition:gap .3s ease}.back-link:hover{gap:1rem}@media (max-width:768px){.article-header{padding:4rem 0 2rem}.article-body{padding:3rem 20px}.article-body h2{font-size:1.5rem}.article-body p,.article-body ul,.article-body ol{font-size:1rem}}</style>
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <nav class="nav">
+                <h1 class="logo">我的博客</h1>
+                <ul class="nav-links">
+                    <li><a href="../index.html">首页</a></li>
+                    <li><a href="../index.html#articles">文章</a></li>
+                    <li><a href="../index.html#contact">联系我</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <div class="article-header">
+        <div class="container">
+            <a href="../index.html#articles" class="back-link">← 返回文章列表</a>
+            <h1 class="hero-title" style="font-size:3.5rem;">AI提示工程：<br>让AI更懂你</h1>
+            <div class="article-meta">
+                <span class="article-meta-item">📅 2025-11-14</span>
+                <span class="article-meta-item">⏱️ 8分钟</span>
+                <span class="article-meta-item">🏷️ Prompt / AI应用</span>
+            </div>
+        </div>
+    </div>
+    <article class="article-body">
+        <p>提示工程（Prompt Engineering）是AI时代最重要的技能之一。一个好的提示词可以让AI输出质量提升10倍，而这个技能不需要编程基础，人人都能掌握。</p>
+        <h2>什么是提示工程</h2>
+        <p>简单来说，提示工程就是如何与AI"对话"的艺术。通过精心设计的提示词，让AI准确理解你的需求，输出高质量的内容。</p>
+        <h2>核心技巧</h2>
+        <h3>1. 角色设定</h3>
+        <p>给AI一个明确的角色，它会更好地理解任务背景：</p>
+        <ul>
+            <li>"你是一位资深的Python开发工程师"</li>
+            <li>"你是一位经验丰富的文案策划"</li>
+            <li>"你是一位专业的数据分析师"</li>
+        </ul>
+        <h3>2. 提供上下文</h3>
+        <p>背景信息越详细，AI的输出越精准。包括：</p>
+        <ul>
+            <li>目标受众是谁</li>
+            <li>使用场景</li>
+            <li>期望的风格和语气</li>
+            <li>具体要求和限制</li>
+        </ul>
+        <h3>3. 分步指令</h3>
+        <p>将复杂任务拆解成清晰的步骤：</p>
+        <ol>
+            <li>先分析问题的核心</li>
+            <li>然后提出3个可能的解决方案</li>
+            <li>最后推荐最优方案并说明理由</li>
+        </ol>
+        <h3>4. 示例引导（Few-shot）</h3>
+        <p>提供几个示例，让AI理解你想要的格式和风格。这是最有效的技巧之一。</p>
+        <h3>5. 思维链（Chain of Thought）</h3>
+        <p>引导AI展示推理过程："让我们一步步思考"。这能显著提升复杂问题的准确率。</p>
+        <h2>实战案例</h2>
+        <blockquote>
+            普通提示："写一篇关于AI的文章"<br><br>
+            优化后："你是一位科技媒体编辑。请写一篇800字的文章，面向初学者介绍AI大模型的应用场景。要求：1)语言通俗易懂 2)包含3个具体案例 3)结尾给出学习建议"
+        </blockquote>
+        <h2>常见错误</h2>
+        <ul>
+            <li><strong>过于简短</strong> - 信息不足导致输出不精准</li>
+            <li><strong>模糊不清</strong> - 没有明确的目标和要求</li>
+            <li><strong>一次性太多</strong> - 任务太复杂，应该拆分</li>
+            <li><strong>忽视迭代</strong> - 第一次输出不满意就放弃</li>
+        </ul>
+        <h2>进阶技巧</h2>
+        <h3>提示词模板化</h3>
+        <p>为常用任务建立提示词模板，提高效率。例如代码审查、文章改写、数据分析等都可以有固定模板。</p>
+        <h3>多轮对话优化</h3>
+        <p>不要期望一次就完美，通过多轮对话逐步优化结果。AI有上下文记忆，能理解你的调整意图。</p>
+        <h3>结合工具使用</h3>
+        <p>现代AI支持工具调用（Function Calling），可以让AI执行搜索、计算、数据库查询等操作。</p>
+        <h2>总结</h2>
+        <p>提示工程是AI时代的核心技能。掌握它的关键是：</p>
+        <ol>
+            <li>明确角色和目标</li>
+            <li>提供充分的上下文</li>
+            <li>使用清晰的结构化指令</li>
+            <li>通过示例引导AI</li>
+            <li>不断迭代优化</li>
+        </ol>
+        <p>开始练习吧！每天使用AI时有意识地优化提示词，很快你就能成为提示工程高手。</p>
+    </article>
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 我的博客. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="../script.js"></script>
+</body>
+</html>

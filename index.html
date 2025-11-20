@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="分享技术、思考与生活的个人博客">
+    <meta name="keywords" content="博客,技术,Web开发,编程,个人网站">
+    <meta name="author" content="Your Name">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="我的博客">
+    <meta property="og:description" content="分享技术、思考与生活的个人博客">
+    <meta property="og:image" content="https://yourdomain.com/og-image.jpg">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="我的博客">
+    <meta name="twitter:description" content="分享技术、思考与生活的个人博客">
+
+    <title>我的博客 - 分享技术、思考与生活</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📝</text></svg>">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <nav class="nav">
+                <h1 class="logo" data-zh="我的博客" data-en="My Blog">我的博客</h1>
+                <ul class="nav-links">
+                    <li><a href="#home" data-zh="首页" data-en="Home">首页</a></li>
+                    <li><a href="#articles" data-zh="文章" data-en="Articles">文章</a></li>
+                    <li><a href="#contact" data-zh="联系我" data-en="Contact">联系我</a></li>
+                    <li>
+                        <button class="lang-switch" id="langSwitch">
+                            <span class="lang-icon">🌐</span>
+                            <span id="currentLang">中文</span>
+                        </button>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h2 class="hero-title" data-zh="欢迎来到<br>我的博客" data-en="Welcome to<br>My Blog">欢迎来到<br>我的博客</h2>
+                <p class="hero-subtitle" data-zh="分享技术、思考与生活" data-en="Sharing Technology, Thoughts and Life">分享技术、思考与生活</p>
+            </div>
+            <div class="hero-carousel">
+                <button class="carousel-nav prev">‹</button>
+                <div class="carousel-container">
+                    <div class="carousel-image">
+                        <img src="https://images.unsplash.com/photo-1635070041078-e363dbe005cb?w=800&q=80" alt="AI人工智能">
+                    </div>
+                    <div class="carousel-image">
+                        <img src="https://images.unsplash.com/photo-1639322537228-f710d846310a?w=800&q=80" alt="芯片科技">
+                    </div>
+                    <div class="carousel-image">
+                        <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=800&q=80" alt="数据可视化">
+                    </div>
+                    <div class="carousel-image">
+                        <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=800&q=80" alt="数字电路">
+                    </div>
+                    <div class="carousel-image">
+                        <img src="https://images.unsplash.com/photo-1614064641938-3bbee52942c7?w=800&q=80" alt="未来科技">
+                    </div>
+                    <div class="carousel-image">
+                        <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=800&q=80" alt="团队协作">
+                    </div>
+                </div>
+                <button class="carousel-nav next">›</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="articles" class="articles">
+        <div class="container">
+            <h2 class="section-title" data-zh="最新文章" data-en="Latest Articles">最新文章</h2>
+            <div class="article-grid">
+                <article class="article-card">
+                    <div class="article-image">
+                        <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&q=80" alt="AI大模型">
+                    </div>
+                    <div class="article-content">
+                        <span class="article-date">2025-11-18</span>
+                        <h3 class="article-title">AI大模型时代：如何抓住机遇</h3>
+                        <p class="article-excerpt">ChatGPT、Claude等大语言模型的出现标志着AI进入新纪元。本文深度解析AI行业趋势，探讨个人和企业如何在这场技术革命中找到自己的位置...</p>
+                        <a href="articles/ai-llm-era.html" class="read-more">阅读更多 →</a>
+                    </div>
+                </article>
+
+                <article class="article-card">
+                    <div class="article-image">
+                        <img src="https://images.unsplash.com/photo-1555255707-c07966088b7b?w=800&q=80" alt="机器学习">
+                    </div>
+                    <div class="article-content">
+                        <span class="article-date">2025-11-16</span>
+                        <h3 class="article-title">机器学习入门：从零到实战</h3>
+                        <p class="article-excerpt">想要进入AI领域但不知从何开始？本文为你梳理机器学习的核心概念，包括监督学习、深度学习、神经网络等，并提供实用的学习路径...</p>
+                        <a href="articles/ml-beginner.html" class="read-more">阅读更多 →</a>
+                    </div>
+                </article>
+
+                <article class="article-card">
+                    <div class="article-image">
+                        <img src="https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=800&q=80" alt="AI提示工程">
+                    </div>
+                    <div class="article-content">
+                        <span class="article-date">2025-11-14</span>
+                        <h3 class="article-title">AI提示工程：让AI更懂你</h3>
+                        <p class="article-excerpt">掌握Prompt Engineering技巧，能让AI输出质量提升10倍。分享如何编写高效提示词，包括角色设定、上下文构建、思维链等进阶技巧...</p>
+                        <a href="articles/prompt-engineering.html" class="read-more">阅读更多 →</a>
+                    </div>
+                </article>
+
+                <article class="article-card">
+                    <div class="article-image">
+                        <img src="https://images.unsplash.com/photo-1535378620166-273708d44e4c?w=800&q=80" alt="计算机视觉">
+                    </div>
+                    <div class="article-content">
+                        <span class="article-date">2025-11-12</span>
+                        <h3 class="article-title">计算机视觉的最新突破</h3>
+                        <p class="article-excerpt">从图像识别到视频生成，计算机视觉技术正在改变世界。深入了解YOLO、Stable Diffusion等前沿模型，以及它们在实际场景中的应用...</p>
+                        <a href="articles/computer-vision.html" class="read-more">阅读更多 →</a>
+                    </div>
+                </article>
+
+                <article class="article-card">
+                    <div class="article-image">
+                        <img src="https://images.unsplash.com/photo-1531746790731-6c087fecd65a?w=800&q=80" alt="AI Agent">
+                    </div>
+                    <div class="article-content">
+                        <span class="article-date">2025-11-10</span>
+                        <h3 class="article-title">AI Agent开发实战指南</h3>
+                        <p class="article-excerpt">AI Agent是下一个风口。本文教你如何构建能自主思考、执行任务的智能代理，涵盖工具调用、记忆系统、多Agent协作等核心技术...</p>
+                        <a href="articles/ai-agent.html" class="read-more">阅读更多 →</a>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title" data-zh="联系我" data-en="Contact Me">联系我</h2>
+            <div class="contact-content">
+                <p class="contact-intro" data-zh="欢迎与我交流,可以通过以下方式联系我:" data-en="Feel free to reach out to me through the following ways:">欢迎与我交流,可以通过以下方式联系我:</p>
+                <div class="contact-methods">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <img src="https://images.unsplash.com/photo-1596526131083-e8c633c948d2?w=400&q=80" alt="Email">
+                        </div>
+                        <h3 data-zh="邮箱" data-en="Email">邮箱</h3>
+                        <a href="mailto:3040600482@qq.com">3040600482@qq.com</a>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <img src="https://images.unsplash.com/photo-1611746872915-64382b5c76da?w=400&q=80" alt="WeChat">
+                        </div>
+                        <h3 data-zh="微信" data-en="WeChat">微信</h3>
+                        <p>AA3040600</p>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <img src="https://images.unsplash.com/photo-1618401471353-b98afee0b2eb?w=400&q=80" alt="GitHub">
+                        </div>
+                        <h3>GitHub</h3>
+                        <a href="https://github.com/yourusername" target="_blank">github.com/yourusername</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 我的博客. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="lang-switch.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

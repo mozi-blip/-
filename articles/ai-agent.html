@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Agent开发实战指南 - 我的博客</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📝</text></svg>">
+<link rel="stylesheet" href="../style.css">
+<style>.article-header{background-color:var(--bg-dark);color:white;padding:6rem 0 3rem;border-bottom:1px solid var(--border-color)}.article-meta{display:flex;gap:2rem;margin-top:1.5rem;opacity:.9;flex-wrap:wrap}.article-meta-item{display:flex;align-items:center;gap:.5rem;color:var(--text-light)}.article-body{max-width:900px;margin:0 auto;padding:4rem 40px}.article-body h2{font-size:2rem;margin-top:3rem;margin-bottom:1rem;color:var(--text-color);border-left:4px solid var(--primary-color);padding-left:1rem}.article-body p{font-size:1.125rem;line-height:1.8;margin-bottom:1.5rem;color:var(--text-light)}.article-body ul{font-size:1.125rem;line-height:1.8;margin-bottom:1.5rem;padding-left:2rem;color:var(--text-light)}.article-body li{margin-bottom:.5rem}.article-body strong{color:var(--primary-color);font-weight:600}.back-link{display:inline-flex;align-items:center;gap:.5rem;color:var(--primary-color);text-decoration:none;margin-bottom:2rem}.back-link:hover{gap:1rem}</style>
+</head>
+<body>
+<header class="header"><div class="container"><nav class="nav"><h1 class="logo">我的博客</h1><ul class="nav-links"><li><a href="../index.html">首页</a></li><li><a href="../index.html#articles">文章</a></li><li><a href="../index.html#contact">联系我</a></li></ul></nav></div></header>
+<div class="article-header"><div class="container"><a href="../index.html#articles" class="back-link">← 返回</a><h1 class="hero-title" style="font-size:3.5rem;">AI Agent开发实战指南</h1><div class="article-meta"><span class="article-meta-item">📅 2025-11-10</span><span class="article-meta-item">⏱️ 12分钟</span></div></div></div>
+<article class="article-body">
+<p>AI Agent是能够自主思考、制定计划、使用工具并执行任务的智能代理。它代表了AI应用的下一个阶段：从被动响应到主动执行。</p>
+<h2>什么是AI Agent</h2>
+<p>传统AI是"问答模式"，你问一句，它答一句。而AI Agent能够：</p>
+<ul><li><strong>理解复杂目标</strong> - 将高层目标分解为可执行步骤</li>
+<li><strong>自主决策</strong> - 根据环境反馈调整策略</li>
+<li><strong>使用工具</strong> - 调用API、搜索、计算、执行代码</li>
+<li><strong>保持记忆</strong> - 记住历史对话和执行结果</li></ul>
+<h2>核心组件</h2>
+<p><strong>1. LLM大脑</strong> - 推理和决策引擎</p>
+<p><strong>2. 记忆系统</strong> - 短期记忆（对话历史）+ 长期记忆（向量数据库）</p>
+<p><strong>3. 工具集</strong> - 搜索、计算器、数据库、API调用等</p>
+<p><strong>4. 规划器</strong> - 制定执行计划，处理复杂任务</p>
+<h2>开发框架</h2>
+<p><strong>LangChain</strong> - 最流行的Agent框架，提供丰富的工具和模板</p>
+<p><strong>AutoGPT</strong> - 自主Agent的先驱，完全自动化执行</p>
+<p><strong>BabyAGI</strong> - 任务驱动的自主Agent</p>
+<p><strong>Claude Code</strong> - Anthropic的Agent实现</p>
+<h2>实战：构建简单Agent</h2>
+<p>一个能够搜索信息、分析数据、生成报告的Agent包含：</p>
+<ul><li>定义工具函数（搜索、计算等）</li>
+<li>设计提示词模板</li>
+<li>实现思维链推理</li>
+<li>处理工具调用结果</li>
+<li>迭代执行直到完成目标</li></ul>
+<h2>应用场景</h2>
+<p><strong>客户服务Agent</strong> - 自动回答问题、查询订单、处理退款</p>
+<p><strong>数据分析Agent</strong> - 自动生成图表、发现数据洞察</p>
+<p><strong>代码助手Agent</strong> - 理解需求、编写代码、debug、测试</p>
+<p><strong>研究助手Agent</strong> - 搜索论文、总结要点、生成综述</p>
+<h2>挑战与解决方案</h2>
+<p><strong>幻觉问题</strong> - 使用RAG检索真实数据，减少编造</p>
+<p><strong>成本控制</strong> - 优化提示词，使用更小的模型</p>
+<p><strong>安全性</strong> - 限制Agent权限，人类监督关键决策</p>
+<h2>未来展望</h2>
+<p>Multi-Agent系统将成为主流，多个专业Agent协作完成复杂任务。AI Agent将从虚拟助手演化为真正的数字员工。</p>
+</article>
+<footer class="footer"><div class="container"><p>&copy; 2025 我的博客. All rights reserved.</p></div></footer>
+<script src="../script.js"></script>
+</body>
+</html>
